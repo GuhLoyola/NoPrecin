@@ -13,7 +13,11 @@ export default function MyDrawer() {
                 headerTitle: () => <Header />,
                 headerTitleAlign: "center",
                 headerStyle: { backgroundColor: "#5946b2" },
-                headerTintColor: "#fff"
+                headerTintColor: "#fff",
+                drawerType: "front",
+                drawerStyle: {
+                    width: 280
+                }
             }}
         >
             <Drawer.Screen name="Home" component={Home} />
